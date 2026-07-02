@@ -1,0 +1,9 @@
+Name: Aditi Shetty
+
+Education: I am studying B.Tech in Electronics and Computer Engineering.
+
+Skills: Python, Machine Learning, SQL, Java.
+
+Projects: Personal Chatbot, Student Management System.
+
+Introduction: I am Aditi Shetty, a B.Tech Electronics and Computer Engineering student with skills in Python, SQL, Java and Machine Learning.
